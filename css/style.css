@@ -1,0 +1,171 @@
+
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+}
+
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav {
+  
+  background: #000000; /* фон */
+  padding: 15px;
+  
+}
+
+nav ul {
+  list-style: none; /* убираем точки */
+  margin: 0;
+  padding: 0;
+  display: flex;/* расположить пункты в одну линию */
+  gap: 5px; /* расстояние между пунктами */
+  justify-content: center;
+  
+}
+
+nav a {
+  color: white;
+  text-decoration: none; /* убрать подчёркивание */
+  
+}
+
+nav a:hover {
+  color: #ff9800; /* при наведении */
+}
+
+.logo{
+  color: #eeecec;
+  padding: 8px;
+  text-align: center;
+}
+
+.monica {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 800px;
+  margin: 70px auto 20px; /* ⬅ 50px сверху, auto по бокам, 20px снизу */
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+
+.monica img {
+  width: 350px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+
+.photo {
+  object-fit: cover; 
+  margin-top: 25px;
+  display: flex;            /* выстраиваем картинки в ряд */
+  gap: 10px;                /* расстояние между картинками */
+  flex-wrap: wrap;          /* перенос на новую строку, если не помещаются */
+  justify-content: center;  /* центрирование по горизонтали */
+}
+
+.photo img {
+  width: 250px;             /* фиксированная ширина картинок */
+  height: auto;             /* сохраняем пропорции */
+  border-radius: 10px;
+}
+
+
+.description h2 {
+  margin-top: 0;
+}
+
+.description p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+li {
+  background: #d1ced0;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+li:hover {
+  color: #eeecec;
+  transform: scale(1.05);
+  background: #1b1b1b;
+}
+
+ footer {
+  background-color: #0f0f0f; 
+  color: #eeecec;
+  text-align: center;
+  padding: 25px;
+ }
+
+
+@media (max-width: 600px) {
+  .monica {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .monica img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .description p {
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .monica {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .monica img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .description p {
+    text-align: center;
+  }
+
+  .container{
+    max-width: 900px;
+  }
+}
